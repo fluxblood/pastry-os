@@ -1,0 +1,94 @@
+/* Pastry OS — дизайн-токены. Светлая и тёмная темы. */
+
+:root {
+  color-scheme: light;
+
+  /* Молочный / белый / светло-серый / пастельно-розовый / бежевый */
+  --bg-canvas: #f6f2ee;
+  --bg-canvas-2: #efe9e3;
+  --bg-elevated: rgba(255, 255, 255, 0.66);
+  --bg-elevated-2: rgba(255, 255, 255, 0.82);
+  --bg-solid: #fffdfb;
+  --bg-sunken: rgba(240, 234, 228, 0.72);
+
+  --ink: #1d1b19;
+  --ink-soft: #6f6862;
+  --ink-dim: #9a938c;
+
+  --accent: #e8b4b8;
+  --accent-strong: #cf8790;
+  --accent-ink: #7a3f46;
+  --sand: #efe4d8;
+
+  --ok: #6f9f7c;
+  --warn: #c99452;
+  --danger: #c06a6a;
+
+  --stroke: rgba(255, 255, 255, 0.62);
+  --stroke-soft: rgba(120, 105, 95, 0.12);
+  --stroke-strong: rgba(120, 105, 95, 0.2);
+
+  --blur: 22px;
+  --blur-strong: 30px;
+
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  --shadow-soft: 0 10px 30px rgba(74, 56, 44, 0.08);
+  --shadow-lift: 0 18px 44px rgba(74, 56, 44, 0.14);
+  --shadow-inner: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --tap: 44px;
+  --nav-h: 62px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  --ease-spring: cubic-bezier(0.22, 1.2, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur: 220ms;
+  --dur-slow: 320ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-canvas: #17161a;
+  --bg-canvas-2: #121114;
+  --bg-elevated: rgba(40, 38, 44, 0.58);
+  --bg-elevated-2: rgba(48, 45, 52, 0.76);
+  --bg-solid: #201e23;
+  --bg-sunken: rgba(28, 26, 31, 0.7);
+
+  --ink: #f3efec;
+  --ink-soft: #b6afaa;
+  --ink-dim: #857e79;
+
+  --accent: #d8a2aa;
+  --accent-strong: #e6bcc2;
+  --accent-ink: #f7e7e9;
+  --sand: #2b2622;
+
+  --ok: #8dba99;
+  --warn: #dcae6f;
+  --danger: #d98b8b;
+
+  --stroke: rgba(255, 255, 255, 0.1);
+  --stroke-soft: rgba(255, 255, 255, 0.07);
+  --stroke-strong: rgba(255, 255, 255, 0.16);
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.34);
+  --shadow-lift: 0 18px 44px rgba(0, 0, 0, 0.46);
+  --shadow-inner: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}

@@ -1,0 +1,114 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(120% 90% at 12% -10%, var(--sand) 0%, transparent 55%),
+      radial-gradient(90% 70% at 100% 0%, var(--bg-canvas-2) 0%, transparent 60%),
+      var(--bg-canvas);
+    color: var(--ink);
+    font-family:
+      -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+    color: inherit;
+  }
+
+  input,
+  textarea {
+    background: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--bg-elevated);
+    border: 1px solid var(--stroke);
+    box-shadow: var(--shadow-soft), var(--shadow-inner);
+    backdrop-filter: blur(var(--blur)) saturate(150%);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(150%);
+  }
+
+  .glass-strong {
+    background: var(--bg-elevated-2);
+    border: 1px solid var(--stroke);
+    box-shadow: var(--shadow-lift), var(--shadow-inner);
+    backdrop-filter: blur(var(--blur-strong)) saturate(160%);
+    -webkit-backdrop-filter: blur(var(--blur-strong)) saturate(160%);
+  }
+
+  .glass-nav {
+    background: color-mix(in srgb, var(--bg-elevated-2) 86%, transparent);
+    border-top: 1px solid var(--stroke-soft);
+    backdrop-filter: blur(var(--blur-strong)) saturate(160%);
+    -webkit-backdrop-filter: blur(var(--blur-strong)) saturate(160%);
+  }
+
+  .safe-bottom {
+    padding-bottom: calc(var(--safe-bottom) + 8px);
+  }
+
+  .safe-top {
+    padding-top: max(var(--safe-top), 8px);
+  }
+
+  .tab-press {
+    transition:
+      transform var(--dur-fast) var(--ease-out),
+      opacity var(--dur-fast) var(--ease-out);
+  }
+
+  .tab-press:active {
+    transform: scale(0.96);
+    opacity: 0.9;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

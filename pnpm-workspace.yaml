@@ -1,0 +1,4 @@
+nodeLinker: hoisted
+strictDepBuilds: false
+onlyBuiltDependencies:
+  - esbuild
